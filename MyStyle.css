@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header, footer {
+    color: DeepPink; 
+    background-color: LavenderBlush; 
+    width: 80%; 
+    margin: 0 auto; 
+    text-align: center; 
+    border: dashed 10pt MistyRose; 
+    border-radius: 60px; 
+    padding: 1%;
+    background-image: url("Nimetu.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; 
+}
+main section {
+    background-color: Linen;
+    border: dotted 8pt Pink;
+    margin: 30px auto; 
+    width: 40%; 
+    padding: 2%;
+}
+main section h2 {
+    color: MediumOrchid;
+    font-variant: all-petite-caps; 
+    text-align: center; 
+}
+nav ul {
+    list-style-type: none; 
+    margin: 0; 
+    padding: 0;
+    overflow: hidden;
+    background-color: Plum; 
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 10px; 
+}
+
+nav li a {
+    display: block;
+    color: MintCream;
+    text-align: center;
+    padding: 20px 24px;
+    text-decoration: none; 
+}
+
+nav li a:hover {
+    background-color: Orchid; 
+}
+@media (max-width: 768px) {
+    header, footer {
+        width: 95%; 
+    }
+
+    main section {
+        width: 80%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        width: 100%; 
+    }
+    nav li {
+        display: block; 
+        width: 100%;
+    }
+}
